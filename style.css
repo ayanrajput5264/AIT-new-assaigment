@@ -1,0 +1,83 @@
+@font-face {
+    font-family: dynapuff;
+    src: url(DynaPuff-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+    background-color: black;
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 3000;
+    font-size: 3000;
+    display: flex;
+    justify-content: center;
+    font-family: DynaPuff;
+    color: white;
+    margin-top: 7%;
+}
+
+
+
+
+h2 {
+    text-align: center;
+    font-weight: 2000;
+    font-size: 2000;
+    color: white;
+}
+
+p {
+    text-align: center;
+    font-weight: 1000;
+    font-size: 1000;
+    color: white;
+}
+
+
+
+.brands {
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top:7%;
+}
+
+.card {
+    width: 300px;
+    text-align: center;
+    padding: 5px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card button {
+    margin-top: 20px;
+    padding: 12px 35px;
+    border-radius: 50px;
+    border: 1px solid white;
+    background: black;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    
+}
+
+.card button:hover {
+    background: white;
+    color: black;
+}
